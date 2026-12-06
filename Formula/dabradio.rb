@@ -1,25 +1,25 @@
 class Dabradio < Formula
   desc "A DAB/DAB+ digital radio decoder"
   homepage "https://github.com/xoolive/desperado"
-  version "0.5.2"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/dabradio-aarch64-apple-darwin.tar.xz"
-      sha256 "8f76f5c29220e1e54c5c03800cfe49c014e5b3b4cc6fd0bbfb162b7f583e86f2"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/dabradio-aarch64-apple-darwin.tar.xz"
+      sha256 "d6a54ab8ea4aec3d097b6478f8a290a0e5079d5e34e14f750ddc3b8a218e71db"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/dabradio-x86_64-apple-darwin.tar.xz"
-      sha256 "f1c6800ddbe81585339317b7aa48bbb158dbb43a7b0853f33d54537e81b169ab"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/dabradio-x86_64-apple-darwin.tar.xz"
+      sha256 "99b9a29fe6f00730c354081136e498f6927d69fbeec81764a8e9c4a57f7f7e12"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/dabradio-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ccf5f93593a1aeabc1a268679da3ef81af8f264a9f42966b7eb9b572218c3b51"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/dabradio-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6b8f8170a2f79957e345f89f615165259be6246182ea2af7a3b47840c5b06c79"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/dabradio-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "364896facf1d00d88120da96022ac2727396da288539bb0e7168cf85b7ee1636"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/dabradio-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8f35bcc27c6363953a71c516cff58b1b13e0314da3d09c4582aedaeead487c9e"
     end
   end
   license "MIT"
