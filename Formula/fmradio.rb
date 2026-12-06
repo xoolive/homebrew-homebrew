@@ -1,25 +1,25 @@
 class Fmradio < Formula
   desc "An FM radio demodulator and RDS decoder in pure Rust"
   homepage "https://github.com/xoolive/desperado"
-  version "0.5.2"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/fmradio-aarch64-apple-darwin.tar.xz"
-      sha256 "b6a717ee3cfdcdf11748c7d1f54b7c77e66ad65ef2d9967dce0ab2ee4ab07849"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/fmradio-aarch64-apple-darwin.tar.xz"
+      sha256 "31aab60e61f4d28c7a441432e1639955ca8c35fcd1852fa8d8e964292d0431fe"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/fmradio-x86_64-apple-darwin.tar.xz"
-      sha256 "e3c7110e5b92bfc258c677c16da04876d60d537dc3c00eb204358d20b815b590"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/fmradio-x86_64-apple-darwin.tar.xz"
+      sha256 "b9e357833adb483eb57e9cedbf2f60e32689f1d13b471ad177f7ce8b7bbd5000"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/fmradio-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8982173607589a1731ba04fe36ec55a2c0da36024334dde4fa0d6f022fa54f52"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/fmradio-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bb617001faf267658bebb4f157b14a51861f6762ea49b5b833ec666ead1d1ac6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/fmradio-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "605698a1b54138e0c1af4379a4cc63da988298ffbbbdc4a89313be5cb0d9b6b8"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/fmradio-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e58b9b09ccb3e4eeafabf08e46034cdfbfbf4f671d52ce8bc2d0a7d572323765"
     end
   end
   license "MIT"
