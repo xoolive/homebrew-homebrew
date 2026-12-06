@@ -1,25 +1,25 @@
 class Voracious < Formula
   desc "VOR signal decoder for aviation navigation"
   homepage "https://github.com/xoolive/desperado"
-  version "0.5.2"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/voracious-aarch64-apple-darwin.tar.xz"
-      sha256 "532e1f6bb13b717cb67ee6fa8a48fcc2ddee1724f722152c6f6019560280d09f"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/voracious-aarch64-apple-darwin.tar.xz"
+      sha256 "539c665325ad9012167289b7c29b477ef8051a04f2f4ff0e283a980b85fc77e6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/voracious-x86_64-apple-darwin.tar.xz"
-      sha256 "2ffb6d68ea4307096042830f0303e6c197756aba17de1a5b26ed2f87a3911543"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/voracious-x86_64-apple-darwin.tar.xz"
+      sha256 "f9e87a019a186819d1b958a2657e46fec7aff74f0da2a9034baadc0b0c82dbe1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/voracious-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8d92926b8ec880bb4b1451880e9c82ae39b94abb40ac1ec3b86189403f8751c4"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/voracious-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b45a71b616b555f2d3f9f254bbe0a6dafd2ded5cf9483c41fead3ea4e4b2604d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/desperado/releases/download/v0.5.2/voracious-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1ae64881d0748f2c929e4dba1313ea987322a314e35bfc88b920cd4102d4fed3"
+      url "https://github.com/xoolive/desperado/releases/download/v0.6.0/voracious-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5d0497d4ec1f99ec7602db94e1d825986bf5643664d376dae63c5bf79403ad30"
     end
   end
   license "MIT"
