@@ -1,25 +1,25 @@
 class Datalink < Formula
   desc "Decode aviation datalink traffic from payloads, SDR, files, and Airframes.io"
   homepage "https://github.com/xoolive/datalink"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/datalink/releases/download/datalink-v0.3.0/datalink-aarch64-apple-darwin.tar.xz"
-      sha256 "606775f2e6d6456ecae1fa343f85b91ef3eaabe5bd71770d891b0a97e7dfbabf"
+      url "https://github.com/xoolive/datalink/releases/download/v0.4.0/datalink-aarch64-apple-darwin.tar.xz"
+      sha256 "019fb73fbdab61308fdd64c75d588aa51c2bcf3738bf098f483b98b4eb835431"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/datalink/releases/download/datalink-v0.3.0/datalink-x86_64-apple-darwin.tar.xz"
-      sha256 "3b4d699153991399645cc0dfa0d23f1ce98389bee3d308074a2898f94d8b568f"
+      url "https://github.com/xoolive/datalink/releases/download/v0.4.0/datalink-x86_64-apple-darwin.tar.xz"
+      sha256 "fd8fc3337ec7240dc2696a87da32b37fd7b78ca52f20edb2aff48534dec86c95"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/datalink/releases/download/datalink-v0.3.0/datalink-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "28f70479331396606796be5ffa439e916ddff7a45bbad92660ff445f47f75c19"
+      url "https://github.com/xoolive/datalink/releases/download/v0.4.0/datalink-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "14d9028a7fee40d6def7e9ea1e6cbbf4a4eade59bb1afa725a5c1a9dcb5de28e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/datalink/releases/download/datalink-v0.3.0/datalink-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "745796cc1bf32f539e4baea266a78666d761a786b75d763af51ec3d4cbf00be5"
+      url "https://github.com/xoolive/datalink/releases/download/v0.4.0/datalink-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ba416400117dec229efaae0ef4541472dde1c95fd9ac0ad430cce06ab0b9b64a"
     end
   end
   license "MIT"
@@ -48,10 +48,18 @@ class Datalink < Formula
   end
 
   def install
-    bin.install "datalink" if OS.mac? && Hardware::CPU.arm?
-    bin.install "datalink" if OS.mac? && Hardware::CPU.intel?
-    bin.install "datalink" if OS.linux? && Hardware::CPU.arm?
-    bin.install "datalink" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "datalink"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "datalink"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "datalink"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "datalink"
+    end
 
     install_binary_aliases!
 
