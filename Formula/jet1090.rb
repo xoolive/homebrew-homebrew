@@ -1,25 +1,25 @@
 class Jet1090 < Formula
   desc "A real-time comprehensive Mode S and ADS-B data decoder"
   homepage "https://github.com/xoolive/jet1090"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/jet1090-aarch64-apple-darwin.tar.xz"
-      sha256 "ee0da23c460a9a9c80f509044abd365769edbd0e4b0fd6f8cf93b8f50f08e95c"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/jet1090-aarch64-apple-darwin.tar.xz"
+      sha256 "71472274159ae8cf8f82ac41eca6b4a7a10643230bdc737044925c1afb2ae9f0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/jet1090-x86_64-apple-darwin.tar.xz"
-      sha256 "f24674c66a1f461406be127d89253bc353fbb700c5c7909e4132e1bbf16a6315"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/jet1090-x86_64-apple-darwin.tar.xz"
+      sha256 "f92abf645360b57bba557960ac747725a5295c870e998464170a7aaa6e673741"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/jet1090-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "df362f2978ba7a3577967a41cdd5e5f910a1bc17dfd71b94b0f71d42683b26dd"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/jet1090-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "37505c40b68fa0b18038385f4d9126daa3bc01b4c7437f193bf64a25e23507f0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/jet1090-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b8cb382f5d1999a044a461350e9badca5b964aa0904000787815d7599aa2fd72"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/jet1090-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b098789feb60606d5a1cc45ffb9e1c85467c4cbc0fb7cdc82a3b44e90296a7d1"
     end
   end
   license "MIT"
