@@ -1,25 +1,25 @@
 class Ship162 < Formula
   desc "A real-time AIS data decoder"
   homepage "https://github.com/xoolive/ship162"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/ship162/releases/download/v0.3.0/ship162-aarch64-apple-darwin.tar.xz"
-      sha256 "a1f0d8049a4776a6f9c848266109a2c448f36a72b98be4eac4a530d65af742d2"
+      url "https://github.com/xoolive/ship162/releases/download/v0.4.0/ship162-aarch64-apple-darwin.tar.xz"
+      sha256 "83b4abc8d3457a9aa608925a23e22056eae4e8fdc32d57fc971bed211a37c004"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/ship162/releases/download/v0.3.0/ship162-x86_64-apple-darwin.tar.xz"
-      sha256 "9058f925b4ce5db50e1af9b313f495feb027955f36c9656c3c9c8021cb913320"
+      url "https://github.com/xoolive/ship162/releases/download/v0.4.0/ship162-x86_64-apple-darwin.tar.xz"
+      sha256 "985f0b403241b415dfa37f1ef6c4eccc03a729f98d12da7f6bbd0a134d770533"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/ship162/releases/download/v0.3.0/ship162-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "48d62c7912d4116af9606d01150d875e5b5b6d9d710dfe42a9947e011b3b7bcb"
+      url "https://github.com/xoolive/ship162/releases/download/v0.4.0/ship162-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c5ed49f1cf85c3139d57a25d42d8e7b2fb59b9350605e53af2e4526c2930216a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/ship162/releases/download/v0.3.0/ship162-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2aabe982a58d387b25c8a49edbeaee6a53d79a9178967c84618c98127dde7a8f"
+      url "https://github.com/xoolive/ship162/releases/download/v0.4.0/ship162-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2a40a60a85d42fd3bc6e306d84ebc12d86ed1ada64e9b088119137da0d042c65"
     end
   end
   license "MIT"
