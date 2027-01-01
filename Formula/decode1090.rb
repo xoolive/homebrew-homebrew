@@ -1,25 +1,25 @@
 class Decode1090 < Formula
   desc "Companion application to rs1090 to decode Mode S and ADS-B signals"
   homepage "https://github.com/xoolive/jet1090"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/decode1090-aarch64-apple-darwin.tar.xz"
-      sha256 "280696d97d8413bdfcd1daea4dd0b21ce1d264499db98dd877886e626db733b2"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/decode1090-aarch64-apple-darwin.tar.xz"
+      sha256 "8a660f1a00826e0c25b181907559fa2272fec79bcc6ad500b24c91238037b7b0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/decode1090-x86_64-apple-darwin.tar.xz"
-      sha256 "84730351bdb0f1217458036c00b495da1351d78b246472d441f0a48bf73c41be"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/decode1090-x86_64-apple-darwin.tar.xz"
+      sha256 "03cf35eba02fbc7f88ed5e886ac54a028f5823f05418cce52204d55ff8449a75"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/decode1090-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "130969449cc866f46741a63de0845b05f5957c407e9b5d4438fa6fa32c9ccea4"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/decode1090-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "293ad7d947fd736a3f4a8412979273cbe15e9007df148810a40372c550d90370"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/xoolive/jet1090/releases/download/v0.9.0/decode1090-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "da9de4364bdeba0fd6828e147c212d56c8fd33c60ed3f02676d823c13d6589ea"
+      url "https://github.com/xoolive/jet1090/releases/download/v0.10.0/decode1090-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "63ccb2d6a543854e823a0d52ae80a3869d1d7bd6f09e18e4e69ff72ff490e539"
     end
   end
   license "MIT"
